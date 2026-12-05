@@ -1,0 +1,76 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color:
+   white;
+  background-repeat: no-repeat;
+  color: black;
+}
+
+.vline
+{
+    position:fixed;
+    top: 0;
+    left: 50%;
+    height: 50vh;
+    width: 2px;
+    background-color: black;
+    z-index: -1;
+    opacity: 0.5;
+    visibility: hidden;
+}
+
+
+#cog1 { fill: #e8838f; }
+#cog2 { fill: #f07e8d; }
+#cog5 { fill: #f8aeb8; }
+
+
+.gsapWrapper {
+
+  visibility: hidden;
+
+  #wBody {
+
+    position: relative;
+    aspect-ratio: 1/1;
+
+    @media (orientation: landscape) {
+      width: 65vh;
+    }
+    @media (orientation: portrait) {
+      height: 65vw;
+    }
+
+
+    #watch {
+      
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 1/1;
+      overflow: visible;
+
+      svg {
+        overflow: visible;
+        width: 100%;
+        height: 100%;
+       /* background-color: #ff2c2c; */
+      }
+      
+    }
+
+  }
+
+}
