@@ -39,6 +39,6 @@ Python projects open their own window, so they need a desktop with Tkinter. Fold
 ## Credits
 
 - [Animated Butterfly](Animated%20Butterfly): original art by @edjonesv, MIT License.
-- [Christmas Tree](Christmas%20Tree): @coding.stella and Programcı Ruhu, [MIT License](Christmas%20Tree/LICENSE).
+- [Christmas Tree](Christmas%20Tree): page credits @coding.stella.
 
 Collection by [Nurlan Mammadli](https://github.com/nurlancoder) · [Instagram](https://www.instagram.com/nurlan.mmdli/)
